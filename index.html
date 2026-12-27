@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华师 Online · 双校区建筑图集</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#d3e8f6;color:#173f38;font:14px/1.5 "Microsoft YaHei",sans-serif;overflow:hidden}
+canvas{display:block;width:100vw;height:100dvh;touch-action:none}
+header,footer,.views{position:fixed;display:flex;align-items:center;gap:6px;z-index:1}
+header{left:24px;right:24px;top:22px;justify-content:space-between;pointer-events:none}
+header>*{pointer-events:auto}
+strong{font:700 22px/1.45 "Songti SC",SimSun,serif;letter-spacing:1px}
+small{font:600 10px/1.4 Arial,sans-serif;letter-spacing:2px;display:block;margin-bottom:3px;color:#447361}
+button,a{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-decoration:none}
+.panel{background:#fffef6f2;box-shadow:0 4px 20px #153c321a;border-radius:14px;padding:6px;display:flex}
+.brand{padding:13px 18px;display:block}
+button{padding:10px 15px;white-space:nowrap;border-radius:10px;font-weight:600}
+button:hover,a:hover{background:#e2eee5}button.active{background:#174c41;color:#fff}button:disabled{opacity:.55;cursor:wait}
+.views{bottom:56px;left:50%;transform:translateX(-50%);max-width:94vw;overflow:auto}
+footer{bottom:12px;left:20px;right:20px;color:white;text-shadow:0 2px 5px #001c18;justify-content:space-between;font-size:12px}
+footer a{padding:4px 7px;background:#122e28aa;border-radius:6px;text-shadow:none}footer a:hover{color:#153f34}
+#state{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);padding:17px 24px;background:#fffef6;border-radius:14px;z-index:2}
+@media(max-width:800px){header{top:12px;left:12px;right:12px;align-items:flex-start;flex-direction:column}.brand{padding:8px 14px}strong{font-size:18px}button{padding:9px 12px}.views{bottom:52px}footer{left:12px;right:12px}footer span{max-width:53%;font-size:10px}}
+</style>
+</head>
+<body>
+<header>
+<div class="panel brand"><small>SCNU ONLINE　/　ARCHITECTURE</small><strong>华南师范大学 · 双校区图集</strong></div>
+<div class="panel" id="sites"><button>石牌校区</button><button>大学城校区</button><button id="export">导出 GLB ↓</button></div>
+</header>
+<nav class="panel views" aria-label="建筑视角"></nav>
+<footer><span>拖动旋转　右键平移　滚轮缩放　双击复位</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap 贡献者</a></footer>
+<div id="state" role="status">正在打开校园模型…</div>
+<script defer src="viewer.js"></script>
+</body></html>
+
