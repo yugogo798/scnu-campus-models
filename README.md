@@ -8,10 +8,12 @@
 
 ## 下载模型
 
+[查看 v1.0.0 发布页](https://github.com/yujunjin798-cell/scnu-campus-models/releases/tag/v1.0.0) · [阅读 AI 制作笔记](docs/making-of.md)
+
 | 选一个校区 | ZIP 大小 | 解压后的文件 | 可以看到 |
 |:--|--:|:--|:--|
-| [下载石牌校区](https://github.com/yujunjin798-cell/scnu-campus-models/raw/refs/heads/main/models/scnu-shipai.zip) | 约 18.3 MiB | `scnu-shipai.glb` | 正门、一课、图书馆、思想者、湖心岛、宿舍与西区街景 |
-| [下载大学城校区](https://github.com/yujunjin798-cell/scnu-campus-models/raw/refs/heads/main/models/scnu-university-town.zip) | 约 6.3 MiB | `scnu-university-town.glb` | 砚湖、文理科楼群、图书馆、音乐厅、体育馆与连廊 |
+| [下载石牌校区](https://github.com/yujunjin798-cell/scnu-campus-models/releases/download/v1.0.0/scnu-shipai.zip) | 约 18.3 MiB | `scnu-shipai.glb` | 正门、一课、图书馆、思想者、湖心岛、宿舍与西区街景 |
+| [下载大学城校区](https://github.com/yujunjin798-cell/scnu-campus-models/releases/download/v1.0.0/scnu-university-town.zip) | 约 6.3 MiB | `scnu-university-town.glb` | 砚湖、文理科楼群、图书馆、音乐厅、体育馆与连廊 |
 
 每个 ZIP 内都有一份 GLB，贴图已嵌入。解压后，在 Blender 中选择 **文件 → 导入 → glTF 2.0**，选中对应的 GLB，再切换到「材质预览」。如果刚导入只能看到场景一角，在三维视图按 Home 查看整体，并适当增大视图裁剪终点。两个校区各有自己的局部原点，建议分场景打开。
 
